@@ -1,0 +1,26 @@
+[
+  {
+    "id": "8530",
+    "titulo": "Manifiesto",
+    "artista": "Víctor Jara",
+    "tono": "Rock"
+  },
+  {
+    "id": "5804",
+    "titulo": "No soy de aquí",
+    "artista": "Facundo Cabral",
+    "tono": "Balada"
+  },
+  {
+    "id": 2199,
+    "titulo": "De la Ausencia y de ti",
+    "artista": "Silvio Rodríguez",
+    "tono": "Trova"
+  },
+  {
+    "id": 9016,
+    "titulo": "Time",
+    "artista": "Pink Floyd",
+    "tono": "Rock"
+  }
+]
